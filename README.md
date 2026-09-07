@@ -1,7 +1,7 @@
 # HDS-F26-Group02-IDKYetProject
 ## Group members
 - Anna Król
-- Natalia ciałoń
+- Natalia Ciałoń
 - Joannis Ploumakis
 - Maria Sarafoglou
 ## Project topic
