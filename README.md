@@ -2,7 +2,7 @@
 ## Group members
 - Anna Król
 - Natalia Ciałoń
-- Joannis Ploumakis
+- Ioannis Ploumakis
 - Maria Sarafoglou
 ## Project topic
 To be decided
