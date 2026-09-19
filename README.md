@@ -50,6 +50,8 @@ Full dataset documentation, file naming rules and column layout are in
 └── results/
     └── figures/
 
+---
+
 ## Project status
 
 - Lecture 1: repository created.
