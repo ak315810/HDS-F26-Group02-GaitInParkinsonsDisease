@@ -1,4 +1,4 @@
-# HDS-F26-Group02-IDKYetProject
+# HDS-Group02-VGRF
 
 ## Group members
 
@@ -14,13 +14,13 @@
 **Working title:** Analysis of vertical ground reaction force (VGRF) during gait in
 Parkinson's disease patients versus healthy controls.
 
-**Status:** topic direction chosen, exact research question not finalised yet.
+**Status:** topic direction chosen.
 
 ---
 
 ## Dataset
 
-**Gait in Parkinson's Disease** (PhysioNet database slug: `gaitpdb`)
+**Gait in Parkinson's Disease** (PhysioNet database: `gaitpdb`)
 
 | Item | Value |
 |---|---|
@@ -58,7 +58,7 @@ approaches like deep learning without careful validation.
 ---
 
 ## Repository structure
-
+Remains uncommited for now.
 ```text
 .
 ├── README.md
