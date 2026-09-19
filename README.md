@@ -55,13 +55,11 @@ Full dataset documentation, file naming rules and column layout are in
 - Lecture 1: repository created.
 - Lecture 2: Open Access dataset selected and documented (`gaitpdb`).
 
----
 
 ## Limitations
 
 The main limitation is sample size and generalizability.With only 166 subjects collected at a single clinical site (Tel-Aviv Sourasky Medical Center), findings may not generalize well to broader or more diverse populations, and the dataset isn't large enough for approaches like deep learning without careful validation.
 
----
 
 # Why this dataset
 
