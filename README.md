@@ -1,15 +1,22 @@
 # HDS-F26-Group02-IDKYetProject
+
 ## Group members
+
 - Anna Król
 - Natalia Ciałoń
 - Ioannis Ploumakis
 - Maria Sarafoglou
+
+---
+
 ## Project topic
 
 **Working title:** Analysis of vertical ground reaction force (VGRF) during gait in
 Parkinson's disease patients versus healthy controls.
 
 **Status:** topic direction chosen, exact research question not finalised yet.
+
+---
 
 ## Dataset
 
@@ -30,8 +37,23 @@ Parkinson's disease patients versus healthy controls.
 | Recording length | approx. 2 minutes of walking at self-selected pace |
 | Total size | approx. 288 MB uncompressed |
 
-Full dataset documentation, file naming rules and column layout are in
+Download instructions, file naming rules and the column layout are in
 [`data/README.md`](data/README.md).
+
+### Why this dataset
+
+This dataset fits the project because it is real clinical sensor data with a clear,
+labelled comparison group (93 Parkinson's patients vs. 73 healthy controls). The files
+themselves are plain text sampled at a constant 100 Hz, so the loading and slicing skills
+from Lecture 1 transfer directly and we can spend our time on the analysis instead of on
+file formats.
+
+### Limitations
+
+The main limitation is sample size and generalisability. With only 166 subjects collected
+at a single clinical site (Tel-Aviv Sourasky Medical Center), findings may not generalise
+well to broader or more diverse populations, and the dataset is not large enough for
+approaches like deep learning without careful validation.
 
 ---
 
@@ -49,6 +71,7 @@ Full dataset documentation, file naming rules and column layout are in
 ├── src/                   # reusable loading / feature functions
 └── results/
     └── figures/
+```
 
 ---
 
@@ -56,15 +79,3 @@ Full dataset documentation, file naming rules and column layout are in
 
 - Lecture 1: repository created.
 - Lecture 2: Open Access dataset selected and documented (`gaitpdb`).
-
-
-## Limitations
-
-The main limitation is sample size and generalizability.With only 166 subjects collected at a single clinical site (Tel-Aviv Sourasky Medical Center), findings may not generalize well to broader or more diverse populations, and the dataset isn't large enough for approaches like deep learning without careful validation.
-
-
-# Why this dataset
-
-This dataset fits the project because it's real clinical sensor data with a clear, labeled comparison group (93 Parkinson's patients vs. 73 healthy controls). The files themselves are plain text sampled at a constant 100 Hz, so the loading and
-slicing skills from Lecture 1 transfer directly and we can spend our time on the analysis
-instead of on file formats.
